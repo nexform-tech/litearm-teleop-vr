@@ -106,7 +106,3 @@ This repository follows the shared NEXFORM ROBOTICS repository standards: the ag
 [`.nexform-standards.json`](.nexform-standards.json), Conventional Commits, and automated
 semantic-release versioning on every merge to
 `main`. All changes land through a pull request.
-
-## License
-
-Copyright © 2026 NEXFORM ROBOTICS. Licensed under the [Apache License 2.0](LICENSE).
